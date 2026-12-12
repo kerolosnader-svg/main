@@ -1,0 +1,23 @@
+# Implementation roadmap
+- [x] Phase 1: Existing Arabic workspace, accounts, clients and permissions preserved.
+- [x] Phase 2: Packages, subscriptions, practical/group lessons, calendar, availability, attendance and transactional conflict/quota rules; verify.
+- [x] Manager-only Evolution settings: secure credentials, status test, successful/failed logs.
+- [x] Phase 3 (local workflows verified; live delivery and schedule activation remain below): Policy-based fines, internal notifications, Evolution messaging/templates/logs and scheduled reminders; verify.
+- [x] Phase 4: Invoices, Arabic documents, payments, expenses and accounting; verify.
+- [x] Phase 5: Secure payroll, reports/exports, global search and complete audit history; verify.
+- [x] Browser desktop installation: manifest, icons and network-only service worker; responsive and permission review.
+- [x] Phase 6 native Windows app: Tauri 2 hosted shell, native alerts, saved window state, trusted navigation, branding and EXE/MSI configuration implemented; web build/typecheck/tests and Windows-target Rust compile passed.
+- [ ] Windows installer verification: compile, sign if selected, install and test EXE/MSI on Windows; blocked by the Linux sandbox and optional signing certificate.
+- [x] First manager activation: reserved email is verified and has manager access.
+- [ ] Automatic reminder schedule: configured every five minutes (288 checks/day); callback verified with scheduler authentication; live scheduled delivery requires publishing and the Evolution key.
+- [ ] Live WhatsApp delivery: server https://evo-evolution-api.tnuhtm.easypanel.host, instance kholosy car received; API key still required.
+- [x] Car care: configurable oil-change alerts by completed practical lessons, license expiry dates and 30/15/7/0-day warnings; browser-verified.
+- [x] Sales workflow: sales role, combined client + subscription page, calendar time-slot lesson creation; browser-verified.
+- [x] Company postponement: rescheduled or indefinite, with visible status and client history; browser-verified.
+- [x] Invoice-led accounts: every invoice is always paid; no unpaid invoice attendance block; outstanding amounts are unbilled subscription balances; multiple partial invoices verified.
+- [x] Finance: invoice-led payments, automatic daily expense items, printable one-page A4 daily report; browser-verified.
+- [x] Payroll: per-subscription sales commissions and per-lesson instructor earnings with paid/reset cycles; database and browser-verified.
+- [x] Client identity: ID card text in sales/client forms and profiles, QR capture, and name/ID search in client selectors, global search and client list; browser-verified.
+- [x] Accounting handoff: realtime new-sales registration notifications with one-click prefilled invoice; verified with separate sales/accounting sessions.
+- [x] Invoices: cash, Visa and InstaPay methods plus branded one-page A4 Arabic PDF using the uploaded company logo; downloaded and visually verified.
+- [x] Booking: introductory lesson for one client, attendance/completion verified with zero package-quota transactions.
